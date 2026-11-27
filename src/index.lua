@@ -1,0 +1,2 @@
+-- amber-hub — minimal Lua helper module
+-- Author: @haddad6link
